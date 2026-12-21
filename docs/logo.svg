@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="ComputerUser logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#273247" />
+      <stop offset="100%" stop-color="#171e2b" />
+    </linearGradient>
+    <linearGradient id="cursor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef4ff" />
+      <stop offset="100%" stop-color="#c3d7fb" />
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded tile matching the Qt tray icon -->
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bg)" stroke="#3b4d6b" stroke-width="2.5" />
+
+  <!-- Subtle screen frame highlight -->
+  <rect x="18" y="18" width="92" height="92" rx="16" fill="none" stroke="#dbe6fa" stroke-opacity="0.08" stroke-width="1.5" />
+
+  <!-- Cursor arrow -->
+  <polygon
+    points="38,26 38,90 58,72 72,102 84,96 70,66 98,62"
+    fill="url(#cursor)"
+    stroke="#0f1520"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+    filter="url(#glow)"
+  />
+
+  <!-- Active agent status indicator -->
+  <circle cx="101" cy="101" r="17" fill="#171e2b" />
+  <circle cx="101" cy="101" r="12.5" fill="#43c477" filter="url(#dotGlow)" />
+</svg>
