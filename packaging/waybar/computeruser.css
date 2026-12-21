@@ -1,0 +1,6 @@
+#custom-computeruser { padding: 0 8px; }
+#custom-computeruser.active { color: #43c477; }
+#custom-computeruser.paused { color: #f6b84a; }
+#custom-computeruser.takeover { color: #8e9dfc; }
+#custom-computeruser.ready { color: #40b394; }
+#custom-computeruser.offline, #custom-computeruser.stopped { color: #768291; }

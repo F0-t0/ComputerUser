@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "computeruser"
+version = "0.3.0"
+description = "Local consent-based AI desktop bridge for Linux"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+tray = ["PySide6>=6.5"]
+
+[project.scripts]
+computeruser = "computeruser.cli:main"
+computeruserctl = "computeruser.cli:main"
+computeruser-daemon = "computeruser.daemon:main"
+computeruser-mcp = "computeruser.mcp:main"
+computeruser-tray = "computeruser.tray:main"
+
+[tool.setuptools.packages.find]
+include = ["computeruser*"]

@@ -1,0 +1,11 @@
+// Merge this custom module into your Waybar config. Add "custom/computeruser"
+// to modules-left, modules-center or modules-right. Keep "tray" enabled too.
+{
+  "custom/computeruser": {
+    "exec": "computeruserctl waybar",
+    "return-type": "json",
+    "interval": 2,
+    "on-click": "computeruserctl viewer-toggle",
+    "on-click-right": "computeruserctl pause"
+  }
+}
